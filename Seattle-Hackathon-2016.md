@@ -6,4 +6,4 @@ Now a global community, each hackathon is initiated and organized by a local tea
 
 **Resources
 - https://www.assetstore.unity3d.com/en/
-- http://www.freesounds.org
+- http://www.freesound.org
